@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\n\nSitemap: [YOUR_FULL_SITE_URL]/sitemap.xml\n
